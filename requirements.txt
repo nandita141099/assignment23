@@ -1,0 +1,16 @@
+langchain
+langchain-community
+langchain-openai
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+chromadb
+wikipedia
+youtube-transcript-api
+pytube
+beautifulsoup4
+lxml
+python-dotenv
+openai
+sentence-transformers
+tiktoken

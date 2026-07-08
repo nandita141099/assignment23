@@ -1,0 +1,7 @@
+LangChain is a framework that helps developers build applications using Large Language Models.
+
+Document loaders are used to load data from different sources.
+
+Text splitters divide long documents into smaller chunks.
+
+These chunks are later converted into embeddings for retrieval.
